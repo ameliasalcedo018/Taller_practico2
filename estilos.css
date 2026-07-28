@@ -1,0 +1,136 @@
+h1{
+    color: black;
+    background-color: rgb(149, 220, 155);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 70px;
+    text-align: center;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+h2{
+    color: black;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    text-transform: uppercase;
+    margin: 8px 0;
+    font-size: 1.1rem;
+}
+
+body{
+    background-color: rgb(166, 164, 161);
+    margin: 0;
+    padding: 0 15px;
+}
+
+.enlace-boton{
+    color: black;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: rgb(149, 220, 155);
+    font-size: 20px;
+    text-transform: uppercase;
+    text-decoration: none;
+    line-height: 2;
+    margin: 20px;
+}
+
+button{
+    color: black;
+    background-color: rgb(149, 220, 155);
+    align-content: center;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 12px;
+}
+
+
+.grid-imgp{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.grid-imgp img{
+    max-width: 100%;
+    height: auto;
+}
+
+.grid-ordenar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.grid-regresar{
+    display: grid;
+    text-align: right;
+}
+
+/*Pestaña de productos */
+
+.grid-productos{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+    text-align: center;
+    margin: 20px auto 65px;
+    max-width: 1200px;
+    padding: 0 15px;
+}
+
+.productos{
+    background-color: rgb(169, 208, 223);
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.productos img{
+    border-radius: 30%;
+    width: 180px;
+    height: 180px;
+    object-fit: contain; 
+    object-position: center;
+    margin: 8px 0;
+}
+
+/* Vacia los productos del carrito */
+.boton-vaciar {
+    background-color: rgb(149, 220, 155);
+    color: black;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 18px;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.boton-vaciar:hover {
+    background-color: rgb(149, 220, 155);
+}
+
+/* Se adapta al tamaño de las pantallas*/
+@media (max-width: 992px) {
+    .grid-productos{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 576px) {
+    .grid-productos{
+        grid-template-columns: 1fr;
+    }
+    h1{
+        font-size: 40px;
+    }
+    .enlace-boton{
+        font-size: 28px;
+    }
+    .productos img{
+        width: 160px;
+        height: 160px;
+    }
+}
